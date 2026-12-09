@@ -23,3 +23,8 @@ Quantitative researcher and algorithmic systems developer focused on **intraday 
 | **`orderflow-walkforward-lab`** | Python · Quant Research | Zero-look-ahead 60d `5m` Walk-Forward engine across 7 indices/equities/commodities (`PF OOS` up to `2.80`) | [Explore Repo](https://github.com/Fern-Garcia/orderflow-walkforward-lab) |
 | **`pine-orderflow-microstructure`** | Pine Script v6 | Real-time Rolling Volume Profile, `CVD` exhaustion, Gamma regime & mobile HUD running under strict free-tier compute limits | [Explore Repo](https://github.com/Fern-Garcia/pine-orderflow-microstructure) |
 | **`serverless-market-alerts`** | Cloudflare Workers · JS | Dependency-free edge worker (`< 5 ms` CPU) streaming 6-asset `5m` real-time orderflow alerts with `±pts` execution levels to Telegram | [Explore Repo](https://github.com/Fern-Garcia/serverless-market-alerts) |
+
+---
+
+### Commercial Licensing & Inquiries
+All repositories listed above are released under the **PolyForm Noncommercial License 1.0.0** (free for personal, educational, and technical evaluation use). For commercial licensing, custom systems, or consulting inquiries, contact **[@Fern-Garcia](https://github.com/Fern-Garcia)** by opening an issue in the corresponding repository.
