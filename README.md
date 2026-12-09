@@ -28,3 +28,10 @@ Quantitative researcher and algorithmic systems developer focused on **intraday 
 
 ### Commercial Licensing & Inquiries
 All repositories listed above are released under the **PolyForm Noncommercial License 1.0.0** (free for personal, educational, and technical evaluation use). For commercial licensing, custom systems, or consulting inquiries, contact **[@Fern-Garcia](https://github.com/Fern-Garcia)** by opening an issue in the corresponding repository.
+
+---
+
+### Disclaimer & Limitation of Liability
+- **Not Financial Advice:** All software, indicators, backtests, and documentation across these repositories are provided strictly for **quantitative research, educational, and technical portfolio evaluation purposes only**. Nothing herein constitutes financial, investment, legal, or trading advice, nor a recommendation or solicitation to buy or sell any financial instrument.
+- **Trading Risk & Zero Liability:** Trading equities, ETFs, futures, options, forex, and leveraged CFDs carries a high level of risk and may result in the loss of all invested capital. Past or simulated walk-forward/out-of-sample performance is not indicative of future results. The software is provided **"AS IS"**, without warranty of any kind regarding data accuracy, latency, uptime, or fitness for live execution. Under no circumstances shall **Fernando Garcia (`@Fern-Garcia`)** be held liable or responsible for any direct, indirect, incidental, or consequential financial losses or damages arising from the use, misuse, or interpretation of this code.
+- **Third-Party Trademarks & Data Compliance:** *TradingView®*, *Pine Script®*, *MetaTrader 5®*, *Cloudflare®*, *Telegram®*, *Alpaca®*, and *OANDA®* are trademarks of their respective owners; these projects are independent and not affiliated with or endorsed by any of them. Users are solely responsible for complying with the terms of service and market-data licensing rules of any third-party API or platform they connect.
