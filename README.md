@@ -24,6 +24,14 @@ Quantitative researcher and algorithmic systems developer focused on **intraday 
 | **`pine-orderflow-microstructure`** | Pine Script v6 | Real-time Rolling Volume Profile, `CVD` exhaustion, Gamma regime & mobile HUD running under strict free-tier compute limits | [Explore Repo](https://github.com/Fern-Garcia/pine-orderflow-microstructure) |
 | **`serverless-market-alerts`** | Cloudflare Workers · JS | Dependency-free edge worker (`< 5 ms` CPU) streaming 6-asset `5m` real-time orderflow alerts with `±pts` execution levels to Telegram | [Explore Repo](https://github.com/Fern-Garcia/serverless-market-alerts) |
 
+### HyperFrames Video Systems (`9:16` Automation)
+
+| Project | Domain | Key Highlight | Link |
+| :--- | :--- | :--- | :--- |
+| **`hyperframes-vertical-studio`** | Studio Suite · CLI | Unified `9:16` HyperFrames orchestrator, cross-platform installer, studio ruleset, compliance framework & skill pack | [Explore Repo](https://github.com/Fern-Garcia/hyperframes-vertical-studio) |
+| **`editorial-kinetic-video-engine`** | JS Engine · Python QA | Dark/Paper kinetic engine, phonetic presenter lip-sync, NumPy procedural SFX bank & Chromium layout audit | [Explore Repo](https://github.com/Fern-Garcia/editorial-kinetic-video-engine) |
+| **`hyperframes-codex-storytelling`** | HyperFrames · Storytelling | Illuminated 3-scene manuscript composition template + `RV1909`/Public-Domain verifier, audio & caption prep | [Explore Repo](https://github.com/Fern-Garcia/hyperframes-codex-storytelling) |
+
 ---
 
 ### Commercial Licensing & Inquiries
